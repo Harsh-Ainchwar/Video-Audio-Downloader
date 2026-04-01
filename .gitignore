@@ -1,0 +1,21 @@
+# Node modules (Never upload these, GitHub will recreate them via package.json)
+node_modules/
+
+# Mac system files
+.DS_Store
+
+# Environment variables / Secrets (Good habit, even if you don't have one yet)
+.env
+cookies.txt
+
+# yt-dlp temporary and downloaded files
+*.part
+*.ytdl
+download_*.mp4
+download_*.mp3
+download_*.webm
+download_*.mkv
+
+# Any other general video/audio files you might have tested
+*.mp4
+*.mp3
